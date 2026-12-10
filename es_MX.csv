@@ -362,7 +362,7 @@ Subtotal,Total parcial,module,Webkul_PurchaseManagement
 Shipping & Handling,Envío y manejo,module,Magento_SalesArchive
 Discount (%1),Descuento (%1),module,Magento_SalesRule
 Discount,Descuento,module,Magestore_PurchaseOrderSuccess
-Grand Total,Gran total,module,Webkul_PurchaseManagement 
+Grand Total,Total general,module,Webkul_PurchaseManagement 
 Fetch,Optener,module,Magento_Sales
 Transaction # %1 | %2,Transación # %1 | %2,module,Magento_Sales
 N/A,N/D,module,WeltPixel_Backend 
@@ -686,10 +686,10 @@ Apply Coupon Code,Aplicar el código del cupón,module,Magento_Sales
 Apply,Aplicar,module,MercadoPago_Core 
 Remove Coupon Code,Eliminar código de cupón,module,Magento_Sales
 Address Information,Datos del Domicilio,module,Webkul_CustomRegistration 
-Payment &amp; Shipping Information,Pago & amp; Información de envío,module,Magento_Sales
-Order Total,Total del Pedido,module,Magestore_InventorySuccess
+Payment &amp; Shipping Information,Información de pago y envío,module,Magento_Sales
+Order Total,Total del pedido,module,Magestore_InventorySuccess
 Order Currency:,Moneda de pedido:,module,Magento_Sales
-Same As Billing Address,La misma dirección que la de facturación,module,Magento_Sales
+Same As Billing Address,Usar la dirección de facturación,module,Magento_Sales
 Select from existing customer addresses:,Selecciona una dirección:,module,Magento_Sales
 Add New Address,Nueva dirección,module,Magento_Sales
 Save in address book,Guardar en la libreta de direcciones,module,Magestore_OneStepCheckout
@@ -719,8 +719,8 @@ Configure and Add to Order,Configurar y agregar al pedido,module,Magento_Sales
 No items,No hay artículos,module,Magento_Sales
 Append Comments,Anexar comentarios,module,Magestore_InventorySuccess
 Email Order Confirmation,Enviar una confirmación del pedido por correo electrónico,module,Magento_Sales
-Grand Total Excl. Tax,Total sin incluir impuestos,module,Magento_Tax
-Grand Total Incl. Tax,Total incluyendo impuestos,module,Magento_Tax
+Grand Total Excl. Tax,Total sin impuestos,module,Magento_Tax
+Grand Total Incl. Tax,Total con impuestos,module,Magento_Tax
 Subtotal (Excl. Tax),Subtotal (Excl. impuestos),module,Magento_Tax
 Subtotal (Incl. Tax),Subtotal (Incl. tax.),module,Magento_Tax
 Payment &amp; Shipping Method,Pago y envío,module,Magento_Shipping
@@ -749,7 +749,7 @@ Gift Message,Mensaje regalo,module,Magento_Sales
 From:,Desde:,module,Webkul_CustomRegistration 
 To:,A:,module,Webkul_CustomRegistration 
 Message:,Mensaje:,module,Webkul_CustomRegistration 
-Shipping &amp; Handling,Envíos &amp; Manejo,module,Magento_Sales
+Shipping &amp; Handling,Envío y manejo,module,Magento_Sales
 Gift Options,Opciones de regalo,module,Magento_Sales
 Create Shipment,Crear envío,module,Magento_Sales
 Invoice and shipment types do not match for some items on this order. You can create a shipment only after creating the invoice.,Tipos de factura y envío no coinciden algunos artículos de esta orden. Puede crear un envío sólo después de crear la factura.,module,Magento_Sales
@@ -969,8 +969,8 @@ Print Credit Memos,Imprimir facturas rectificadas,module,Magento_SalesArchive
 Print All,Imprimir todo,module,Magento_SalesArchive
 Print Shipping Labels,Imprimir etiquetas de envío,module,Magento_SalesArchive
 Purchase Date,Fecha de compra,module,Magento_SalesArchive
-Grand Total (Base),Gran Total (Base),module,Magento_SalesArchive
-Grand Total (Purchased),Gran Total (comprado),module,Magento_SalesArchive
+Grand Total (Base),Total general (moneda base),module,Magento_SalesArchive
+Grand Total (Purchased),Total general (moneda de compra),module,Magento_SalesArchive
 Customer Email,Correo del cliente,module,Magestore_Rewardpoints
 Shipping and Handling,Gastos de envío,module,Magento_SalesArchive
 PDF Invoices,Facturas en PDF,module,Magento_SalesArchive
@@ -1187,8 +1187,8 @@ Subtotal (Excl.Tax),Subtotal (excl. impuestos),module,Magento_Tax
 Subtotal (Incl.Tax),Subtotal (incl. impuestos),module,Magento_Tax
 Shipping & Handling (Excl.Tax),Envío y servicio (impuestos no incluídos),module,Magento_Tax
 Shipping & Handling (Incl.Tax),Envío y servicio (impuestos incluídos),module,Magento_Tax
-Grand Total (Excl.Tax),Total (impuestos no incluídos),module,Magento_Tax
-Grand Total (Incl.Tax),Total (impuestos incluídos),module,Magento_Tax
+Grand Total (Excl.Tax),Total sin impuestos,module,Magento_Tax
+Grand Total (Incl.Tax),Total con impuestos,module,Magento_Tax
 Manage Tax Rates,Gestión de las tasas de impuestos,module,Magento_Tax
 New Tax Rate,Nueva tarifa de impuesto,module,Magento_Tax
 Tax Zones and Rates,Zonas de impuestos y tarifas,module,Magento_TaxImportExport
@@ -1310,8 +1310,8 @@ Rate,Interés,module,Magento_TaxImportExport
 Subtotal Only,Solo Subtotal,module,Magento_Tax
 (Excl. Tax),(Excl. Impuesto),module,Magento_Tax
 (Incl. Tax),(Incl. impuesto),module,Magento_Tax
-Order Total Excl. Tax,Orden Total Excl. Impuesto,module,Mageplaza_AbandonedCart 
-Order Total Incl. Tax,Orden Total Incl. Impuesto,module,Mageplaza_AbandonedCart 
+Order Total Excl. Tax,Total del pedido sin impuestos,module,Mageplaza_AbandonedCart 
+Order Total Incl. Tax,Total del pedido con impuestos,module,Mageplaza_AbandonedCart 
 Your credit card will be charged for,Se cobrará a tu tarjeta,module,Magento_Tax
 An error occurred while loading tax rates.,Ocurrió un error al cargar las tasas de impuestos.,module,Magento_Tax
 You will be charged for,Se le cobrará por,module,Magento_Tax
@@ -3224,7 +3224,7 @@ Date of Birth,Fecha de nacimiento,module,Magento_Customer
 Bad request.,Solicitud incorrecta.,module,Magento_Invitation
 This confirmation key is invalid or has expired.,Esta clave de confirmación no es válido o ha caducado.,module,Magento_Customer
 There was an error confirming the account,Error al confirmar la cuenta,module,Magento_Customer
-"If you are a registered VAT customer, please click <a href=""%1"">here</a> to enter your shipping address for proper VAT calculation.","Si eres un cliente registrado de IVA, por favor haga clic <a href=""%1""> aquí</a> para ingresar su dirección de envío para el adecuado cálculo del IVA.",module,Magento_Customer
+"If you are a registered VAT customer, please click <a href=""%1"">here</a> to enter your shipping address for proper VAT calculation.","Si estás registrado para el IVA, haz clic <a href=""%1"">aquí</a> para ingresar tu dirección de envío y calcular el IVA correctamente.",module,Magento_Customer
 "If you are a registered VAT customer, please click <a href=""%1"">here</a> to enter your billing address for proper VAT calculation.","Si estás registrado para el IVA, haz clic <a href=""%1"">aquí</a> para ingresar tu dirección de facturación y calcular el IVA correctamente.",module,Magento_Customer
 Thank you for registering with %1.,Gracias por registrarse en %1.,module,Magento_Customer
 Please check your email for confirmation key.,"Por favor, revise su correo electrónico y busque la clave de confirmación. Si dicho correo electrónico no aparece en su buzón de entrada, revise su carpeta de correo basura o equivalente (Spam/Bulk/Junk).",module,Magento_Customer
@@ -3234,7 +3234,7 @@ Wrong email.,Se especificó una dirección de correo electrónico incorrecta.,mo
 "There is already an account with this email address. If you are sure that it is your email address, <a href=""%1"">click here</a> to get your password and access your account.","Ya existe una cuenta con esta dirección de correo electrónico. Si está seguro de que es su dirección de correo electrónico, <a href=""%1"">haga clic aquí</a> para obtener su contraseña y acceder a su cuenta.",module,Mageplaza_SocialLogin
 We can't save the customer.,No se pudo guardar el cliente.,module,Mageplaza_SocialLogin
 Please make sure your passwords match.,"Por favor, asegúrese de que sus contraseñas coinciden.",module,Mageplaza_SocialLogin
-"If you are a registered VAT customer, please <a href=""%1"">click here</a> to enter your shipping address for proper VAT calculation.","Si eres un cliente registrado de IVA, por favor haga clic <a href=""%1""> aquí</a> para ingresar su dirección de envío para el adecuado cálculo del IVA.",module,Magento_Customer
+"If you are a registered VAT customer, please <a href=""%1"">click here</a> to enter your shipping address for proper VAT calculation.","Si estás registrado para el IVA, <a href=""%1"">haz clic aquí</a> para ingresar tu dirección de envío y calcular el IVA correctamente.",module,Magento_Customer
 "If you are a registered VAT customer, please <a href=""%1"">click here</a> to enter your billing address for proper VAT calculation.","Si estás registrado para el IVA, <a href=""%1"">haz clic aquí</a> para ingresar tu dirección de facturación y calcular el IVA correctamente.",module,Magento_Customer
 You saved the account information.,Datos guardados.,module,Magento_Customer
 You did not sign in correctly or your account is temporarily disabled.,No iniciaste sesión correctamente o tu cuenta está desactivada temporalmente.,module,Magento_User
@@ -3331,8 +3331,8 @@ Male,Masculino,module,Webkul_PurchaseManagement
 Female,Hembra,module,Webkul_PurchaseManagement 
 Not Specified,No especificado,module,Magento_Customer
 Thank you for registering with,Gracias por registrarse con,module,Magento_Customer
-enter your billing address for proper VAT calculation,introduzca su dirección de facturación para el adecuado cálculo del IVA,module,Magento_Customer
-enter your shipping address for proper VAT calculation,introduzca su dirección de envío para el adecuado cálculo del IVA,module,Magento_Customer
+enter your billing address for proper VAT calculation,ingresa tu dirección de facturación para calcular el IVA correctamente,module,Magento_Customer
+enter your shipping address for proper VAT calculation,ingresa tu dirección de envío para calcular el IVA correctamente,module,Magento_Customer
 Please enter new password.,"Por favor, introduzca una nueva contraseña.",module,Magento_Customer
 NoSuchEntityException,NoSuchEntityException,module,Magento_Customer
 Exception,Excepción,module,Magento_SharedCatalog
@@ -3718,7 +3718,7 @@ On Gesture,Sobre el gesto,module,Magento_Msrp
 In Cart,En carrito,module,Magento_Msrp
 Before Order Confirmation,Antes de la confirmación del pedido,module,Magento_Msrp
 What's this?,¿Qué es esto?,module,Magento_Persistent
-Order total will be displayed before you submit the order,El total del pedido se mostrará antes de enviar la orden,module,Magento_Msrp
+Order total will be displayed before you submit the order,Verás el total antes de enviar el pedido,module,Magento_Msrp
 You will see the order total before you submit the order.,Podrás ver el total de la orden antes de enviar el pedido.,module,Magento_Msrp
 Actual Price,Precio real,module,Magento_Msrp
 Minimum Advertised Price,Precio mínimo,module,Magento_Msrp
@@ -3950,10 +3950,10 @@ Some addresses cannot be used due to country-specific configurations.,Algunas di
 Please check the billing address information. %1,Revisa la dirección de facturación. %1,module,Magento_Quote
 Please select a valid payment method.,Selecciona un método de pago válido.,module,Magento_Quote
 Store Credit,Crédito de tienda,module,Magento_Quote
-Cart contains virtual product(s) only. Shipping address is not applicable.,El carrito solo tiene productos virtuales. No aplica envío.,module,Magento_Quote
+Cart contains virtual product(s) only. Shipping address is not applicable.,"El carrito sólo contiene productos virtuales, por lo que no se requiere una dirección de envío.",module,Magento_Quote
 Shipping address not set.,Falta la dirección de envío.,module,Magento_Quote
 Cannot set shipping method. %1,No se pudo configurar el envío. %1,module,Magento_Quote
-Shipping method is not applicable for empty cart,El método de envío no aplica para carrito vacío,module,Magento_Quote
+Shipping method is not applicable for empty cart,No se puede elegir un método de envío con el carrito vacío,module,Magento_Quote
 Cart contains virtual product(s) only. Shipping method is not applicable.,El carrito solo tiene productos virtuales. No aplica envío.,module,Magento_Quote
 "Carrier with such method not found: %1, %2","No se ha encontrado el transportista con dicho método: %1, %2",module,Magento_Quote
 Minimum Order Amount Exceeded.,Se superó el importe mínimo del pedido.,module,Magento_Quote
@@ -4104,7 +4104,7 @@ Quantity was recalculated from %1 to %2,La cantidad se calculó a partir de %1 a
 We adjusted product quantities to fit the required increments.,Ajustamos las cantidades al incremento requerido.,module,Magento_Checkout
 This quote item does not exist.,Este artículo de presupuesto no existe.,module,Magento_Checkout
 Display number of items in cart,Mostrar cantidad,module,Magento_Checkout
-Unable to save shipping information. Please check input data.,No se pudo guardar el envío. Revisa los datos.,module,Magento_Checkout
+Unable to save shipping information. Please check input data.,No se pudo guardar la información de envío. Revisa los datos.,module,Magento_Checkout
 item,artículo,module,Magento_RequisitionList
 items,artículos,module,Magento_RequisitionList
 Totals calculation is not applicable to empty cart,No aplica calcular totales en carrito vacío,module,Magento_Checkout
@@ -4138,7 +4138,7 @@ Checkout Type,Tipo de pago,module,Magento_Checkout
 Customer:,Cliente:,module,Magento_Checkout
 Total:,Total:,module,Magento_Checkout
 Date & Time:,Fecha y hora:,module,Magento_ScheduledImportExport
-My billing and shipping address are the same,Mi dirección de facturación y envío es la misma,module,Magestore_OneStepCheckout
+My billing and shipping address are the same,Mis direcciones de facturación y de envío son iguales,module,Magestore_OneStepCheckout
 Estimated Total,Total,module,Magento_Checkout
 You can create an account after checkout.,Puedes crear una cuenta después de pagar.,module,Magestore_OneStepCheckout
 You already have an account with us. Sign in or continue as guest.,Ya tienes cuenta. Inicia sesión o sigue como invitado.,module,Magestore_OneStepCheckout
@@ -4292,7 +4292,7 @@ Reports,Informes,module,Magento_Search
 New Accounts Report,Reporte de cuentas,module,Magento_Reports
 Customers by Number of Orders,Clientes por pedidos,module,Magento_Reports
 Order Count Report,Informe de cuenta de orden,module,Magento_Reports
-Order Total Report,Informe de Total de Orden,module,Magento_Reports
+Order Total Report,Reporte de totales de pedidos,module,Magento_Reports
 Downloads Report,Informe de descargas,module,Magento_Reports
 Low Stock,Stock bajo,module,Magento_Reports
 Low Stock Report,Reporte stock bajo,module,Magento_Reports
@@ -4473,21 +4473,21 @@ Item not found or already ordered,Artículo no encontrado o ya fue pedido,module
 Please check shipping addresses information.,Revisa las direcciones de envío.,module,Magento_Multishipping
 Please specify shipping methods for all addresses.,Elige envío para todas las direcciones.,module,Magento_Multishipping
 Select Addresses,Seleccione direcciones,module,Magento_Multishipping
-Billing Information,Información de pago,module,Magento_Paypal
+Billing Information,Información de facturación,module,Magento_Paypal
 Order Success,Pedido Exitoso,module,Magestore_SupplierSuccess
 Default Billing,Facturación predeterminada,module,Magento_Multishipping
 Default Shipping,Envío predeterminado,module,Magento_Multishipping
 Select Address,Seleccionar dirección,module,Magento_Multishipping
-Back to Billing Information,Volver a facturación,module,Magento_Multishipping
-Please select a shipping address for applicable items.,Elige una dirección de envío.,module,Magento_Multishipping
+Back to Billing Information,Volver a la información de facturación,module,Magento_Multishipping
+Please select a shipping address for applicable items.,Selecciona una dirección de envío para los artículos que la requieren.,module,Magento_Multishipping
 Send To,Enviar a,module,Magento_Multishipping
 A shipping selection is not applicable.,La selección de envío no aplica.,module,Magento_Multishipping
-Go to Shipping Information,Ir a envío,module,Magento_Multishipping
+Go to Shipping Information,Ir a la información de envío,module,Magento_Multishipping
 Update Qty &amp; Addresses,Actualizar Cant. &amp; Direcciones,module,Magento_Multishipping
 Enter a New Address,Ingresar una nueva dirección,module,Magento_Multishipping
 Back to Shopping Cart,Volver al carrito,module,Magento_Multishipping
 Go to Review Your Order,Ir a revisar,module,Magento_Multishipping
-Back to Shipping Information,Volver a envío,module,Magento_Multishipping
+Back to Shipping Information,Volver a la información de envío,module,Magento_Multishipping
 Other items in your order,Otros artículos en su pedido,module,Magento_Multishipping
 Edit Items,Editar elementos,module,Magento_Multishipping
 Shipping is not applicable.,El envío no aplica.,module,Magento_Multishipping
@@ -4498,7 +4498,7 @@ Order Review,Revisión,module,Magestore_OneStepCheckout
 Grand Total:,Total:,module,Magento_Multishipping
 Submitting order information...,Enviando la información del pedido...,module,Magento_Paypal
 "Sorry, no quotes are available for this order right now.","Lo sentimos, no hay cotizaciones disponibles para este pedido en este momento.",module,Magento_Paypal
-Continue to Billing Information,Continuar a facturación,module,Magento_Multishipping
+Continue to Billing Information,Continuar a la información de facturación,module,Magento_Multishipping
 Back to Select Addresses,Volver a direcciones,module,Magento_Multishipping
 Thanks for your order. We'll email you order details and tracking information.,Gracias por su pedido. Te enviaremos por email detalles del pedido y la información de seguimiento.,module,Magento_Multishipping
 Your order numbers are:,Sus números de orden son:,module,Magento_Multishipping
@@ -5856,7 +5856,7 @@ Cannot download country,Cannot download country,module,Magento_InventoryDistance
 Undefined country code,Undefined country code,module,Magento_InventoryDistanceBasedSourceSelection
 Unknown geoname for %1,Nombre geográfico desconocido para %1,module,Magento_InventoryDistanceBasedSourceSelection
 Distance Priority,Distance Priority,module,Magento_InventoryDistanceBasedSourceSelection
-Algorithm which provides Source Selections based on shipping address distance from the source,Algoritmo que selecciona origen según distancia,module,Magento_InventoryDistanceBasedSourceSelection
+Algorithm which provides Source Selections based on shipping address distance from the source,Algoritmo que selecciona los orígenes según su distancia a la dirección de envío,module,Magento_InventoryDistanceBasedSourceSelection
 Driving,Driving,module,Magento_InventoryDistanceBasedSourceSelectionAdminUi
 Walking,Walking,module,Magento_InventoryDistanceBasedSourceSelectionAdminUi
 Bicycling,Bicycling,module,Magento_InventoryDistanceBasedSourceSelectionAdminUi
@@ -6208,7 +6208,7 @@ PayPal gateway has rejected request. %1,La pasarela de PayPal rechazó la solici
 The PayPal gateway rejected the request. %1,La pasarela de PayPal rechazó la solicitud. %1,module,Magento_Paypal
 I'm sorry - but we were not able to process your payment. Please try another payment method or contact us so we can assist you.,No pudimos procesar tu pago. Prueba con otro método de pago o comunícate con nosotros para recibir ayuda.,module,Magento_Paypal
 I'm sorry - but we are not able to complete your transaction. Please contact us so we can assist you.,"Lo sentimos, pero no hemos podido finalizar su transacción. Por favor, póngase en contacto con nosotros si necesita ayuda.",module,Magento_Paypal
-"A match of the Shipping Address City, State, and Postal Code failed.","No coincide ciudad, estado o código postal de envío.",module,Magento_Paypal
+"A match of the Shipping Address City, State, and Postal Code failed.","La ciudad, el estado o el código postal de la dirección de envío no coincide.",module,Magento_Paypal
 The payment method code is not set.,El código del método de pago no está configurado.,module,Magento_Paypal
 The reference ID is not set.,No se estableció el ID de referencia.,module,Magento_Paypal
 Unable to save Billing Agreement:,No se pudo guardar el acuerdo:,module,Magento_Paypal
@@ -6492,7 +6492,7 @@ Save credit card information for future use.,Guardar tarjeta,module,Magento_Payp
 "Sorry, something went wrong.","Lo sentimos, algo salió mal.",module,Magento_Paypal
 PayPal Section,Sección PayPal,module,Magento_Paypal
 PayPal Settlement,Liquidación PayPal,module,Magento_Paypal
-Place Order Using Billing Agreements,Hacer pedido con acuerdo,module,Magento_Paypal
+Place Order Using Billing Agreements,Hacer un pedido con un acuerdo de facturación,module,Magento_Paypal
 Merchant Location,Ubicación del minorista,module,Magento_Paypal
 Merchant Country,País de envío,module,Magento_Paypal
 "If not specified, Default Country from General Config will be used","Si no se especifica, use el país por defecto de la configuración general",module,Magento_Paypal
@@ -6853,7 +6853,7 @@ Suggested Term,Término sugerido,module,Magento_AdvancedSearch
 """model"" value should be specified","Se debe especificar el valor del ""modelo""",module,Magento_UrlRewriteGraphQl
 The order is not ready for pickup,El pedido no está listo para recolección,module,Magento_InventoryInStorePickupSales
 Pickup Location Code is required for In-Store Pickup Delivery Method.,El código del punto de recolección es obligatorio para el método «Recolección en tienda».,module,Magento_InventoryInStorePickupQuote
-Pickup Location Address does not match Shipping Address for In-Store Pickup Quote.,La dirección de recogida no coincide con la de envío.,module,Magento_InventoryInStorePickupQuote
+Pickup Location Address does not match Shipping Address for In-Store Pickup Quote.,La dirección del punto de recolección no coincide con la dirección de envío de la cotización para recolección en tienda.,module,Magento_InventoryInStorePickupQuote
 Quote does not have Pickup Location assigned.,Quote does not have Pickup Location assigned.,module,Magento_InventoryInStorePickupQuote
 The customer has been notified and shipment created.,Cliente notificado y envío creado.,module,Magento_InventoryInStorePickupSalesAdminUi
 We can't notify the customer right now.,No se pudo notificar al cliente.,module,Magento_InventoryInStorePickupSalesAdminUi
@@ -8197,7 +8197,7 @@ kg,kg,module,Magestore_InventorySuccess
 Delete Package,Eliminar paquete,module,Magestore_InventorySuccess
 Explanation,Explicación,module,Magestore_InventorySuccess
 Carrier,Transportista,module,Magento_Shipping
-Shipping &amp; Handling Information,Envío y manejo,module,Magento_Shipping
+Shipping &amp; Handling Information,Información de envío y manejo,module,Magento_Shipping
 Track Order,Seguimiento de pedidos,module,Magento_Shipping
 Shipping and Tracking Information,Envío y rastreo,module,Magento_Shipping
 Track this shipment,Realizar un seguimiento de este envío,module,Magento_Shipping
@@ -8604,7 +8604,7 @@ Invalid return from Mollie.,Respuesta no válida de Mollie.,module,Mollie_Magent
 There was an error checking the transaction status.,Ocurrió un error al consultar el estado de la transacción.,module,Mollie_Magento2
 "Transaction failed. Please verify your billing information and payment method, and try again.",Falló la transacción. Verifica tus datos de facturación y el método de pago e inténtalo de nuevo.,module,Mollie_Magento2
 "Payment canceled, please try again.",Se canceló el pago. Inténtalo de nuevo.,module,Mollie_Magento2
-Payment Method not found,Payment Method not found,module,Mollie_Magento2
+Payment Method not found,No se encontró el método de pago,module,Mollie_Magento2
 Canceled because an error occurred while redirecting the customer to Mollie,Cancelado por error al redirigir al cliente a Mollie,module,Mollie_Magento2
 "A Timeout while connecting to %1 occurred, this could be the result of an outage. Please try again or select another payment method.",Se agotó el tiempo de espera al conectar con %1. El servicio podría estar interrumpido. Inténtalo de nuevo o elige otro método de pago.,module,Mollie_Magento2
 The required payment token is not available,El token de pago requerido no está disponible,module,Mollie_Magento2
@@ -14386,7 +14386,7 @@ Unable to remove customer. Error: %1,No se puede eliminar al cliente. Error: %1,
 Unable to save customer with ID %1. Error: %2,No se puede guardar al cliente con el ID %1. Error: %2,module,Amasty_Stripe 
 Unable to save new customer. Error: %1,No se puede guardar un nuevo cliente. Error: %1,module,Amasty_Stripe 
 Wrong transaction status,Estado de transacción incorrecto,module,Magento_BraintreeTwo
-You will be able to add new saved cards as soon as you provide your full billing address.,Podrá agregar nuevas tarjetas guardadas tan pronto como proporcione su dirección de facturación completa.,module,Amasty_Stripe 
+You will be able to add new saved cards as soon as you provide your full billing address.,Podrás guardar nuevas tarjetas cuando ingreses tu dirección de facturación completa.,module,Amasty_Stripe 
 0.01-0.99,0.01-0.99,module,Amasty_XmlSitemap 
 Add new Item,Agregar ítem nuevo,module,Amasty_XmlSitemap 
 always,siempre,module,Amasty_XmlSitemap 
@@ -14459,7 +14459,7 @@ Attach Shipment as PDF,Adjunta los detalles del envio como PDF,module,Fooman_Ema
 Attach Terms and Conditions,Adjunta los Terminos de venta y condiciones,module,Fooman_EmailAttachments
 %1 items in wish list,%1 artículos en lista de deseos,module,Magento_MultipleWishlist
 1 item in wish list,1 artículo en lista de deseos,module,Magento_MultipleWishlist
-Continue to Shipping Information,Seleccione el método de envío,theme,frontend/Smartwave/porto
+Continue to Shipping Information,Continuar a la información de envío,theme,frontend/Smartwave/porto
 Copy Selected to Wish List,Copiar seleccionado a la lista de deseos,module,Magento_MultipleWishlist
 Copy to Wish List,Copiar a lista de deseos,module,Magento_MultipleWishlist
 Go to Checkout,Ir a pagar,module,Magento_NegotiableQuote
@@ -15413,11 +15413,11 @@ Authorization expired,Autorización caducada,module,Magento_BraintreeTwo
 Authorizing,Autorizando,module,Magento_BraintreeTwo
 Be sure to Enable Advanced Fraud Protection in Your Braintree Account in Settings/Processing Section,Asegúrese de habilitar la protección avanzada contra fraudes en su cuenta de Braintree en la sección Configuración / Procesamiento,module,Magento_Braintree
 Be sure to Enable AVS and/or CVV in Your Braintree Account in Settings/Processing Section.,Asegúrese de habilitar AVS y / o CVV en su cuenta de Braintree en la sección Configuración / Procesamiento.,module,Magento_Braintree
-Billing address format is invalid.,Formato de dirección de facturación es incorrecto.,module,Magento_Braintree
+Billing address format is invalid.,El formato de la dirección de facturación no es válido.,module,Magento_Braintree
 Braintree error response.,Respuesta de error de Braintree.,module,Magento_BraintreeTwo
 Braintree Settlement,"{""Securely login into our website using your existing Amazon details."":""Securely login to our website using your existing Amazon details.""}",module,Magento_Braintree
 Braintree Settlement Report,Informe de solución de Braintree,module,Magento_BraintreeTwo
-Cannot provide a billing address unless also providing a credit card.,"No puede proporcionar una dirección de facturación, a menos que también proporciona una tarjeta de crédito.",module,Magento_Braintree
+Cannot provide a billing address unless also providing a credit card.,"Para ingresar una dirección de facturación, también debes indicar una tarjeta de crédito.",module,Magento_Braintree
 Cannot refund a transaction transaction in settling status on this merchant account. Try again after the transaction has settled.,No se reembolsará una transacción de la transacción en la resolución de status en esta cuenta. Inténtelo de nuevo después de que la transacción se ha establecido.,module,Magento_Braintree
 Cannot refund a transaction unless it is settled.,No se puede reembolsar una transacción a menos que se resuelva.,module,Magento_Braintree
 Cannot refund a transaction with a suspended merchant account.,No se reembolsará una transacción con una cuenta suspendida.,module,Magento_Braintree
@@ -15472,7 +15472,7 @@ MM,MM,module,Magento_BraintreeTwo
 No authorization transaction to proceed capture.,Ninguna transacción de autorización para proceder a la captura.,module,Magento_BraintreeTwo
 Partial settlements are not supported by this processor.,Los créditos no son compatibles con este procesador.,module,Magento_Braintree
 Payment instrument type is not accepted by this merchant account.,Este metodo de pago no se acepta en las cuentas comerciales.,module,Magento_Braintree
-Payment method nonce can't be retrieved.,La forma de pago no puede ser recuperada.,module,Magento_Braintree
+Payment method nonce can't be retrieved.,No se pudo obtener el token de un solo uso del método de pago.,module,Magento_Braintree
 Payment Type,Tipo de pago,module,Magento_Eway
 PayPal Account,Cuenta de Paypal,module,Magento_Vault
 PayPal Accounts are not accepted by this merchant account.,Las cuentas de PayPal no son aceptadas en la cuenta de comerciante.,module,Magento_Braintree
@@ -15534,7 +15534,7 @@ YY,AA,module,Magento_BraintreeTwo
 &nbsp,&nbsp,module,Magento_Persistent
 Basic BraintreeTwo Settings,Configuración básica BraintreeTwo,module,Magento_BraintreeTwo
 BraintreeTwo,Dos Braintree,module,Magento_BraintreeTwo
-Payment method nonce can\'t be retrieved.,La forma de pago no puede ser recuperada.,module,Magento_BraintreeTwo
+Payment method nonce can\'t be retrieved.,No se pudo obtener el token de un solo uso del método de pago.,module,Magento_BraintreeTwo
 Paypal account,Cuenta de PayPal,module,Magento_BraintreeTwo
 Dynamic Price,Precio dinámico,module,Magento_Bundle
 Dynamic SKU,SKU dinámico,module,Magento_Bundle
@@ -15886,7 +15886,7 @@ Forgot Password,Se te olvidó tu contraseña,module,Mageplaza_SocialLogin
 Maximum Display Recently Added Item(s),Despliegue Máximo de Elemento(s) Recientemente Agregado(s),module,Magento_Checkout
 Method Title,Título del método,module,Magento_Checkout
 Please select at least one product to add to cart,Selecciona al menos un producto para agregar al carrito,module,Magento_Checkout
-Please specify a regionId in shipping address.,"Por favor, especifique un regionId en la dirección de envío.",module,Magento_Checkout
+Please specify a regionId in shipping address.,Indica el regionId en la dirección de envío.,module,Magento_Checkout
 Recently added item(s),Elementos agregados recientemente,module,Magento_Checkout
 Require Customer To Be Logged In To Checkout,Kundenanmeldung für Bestellvorgang erforderlich,module,Magento_Checkout
 Select Method,Seleccionar método,module,Magento_Checkout
@@ -15894,11 +15894,11 @@ Shopping Cart Sidebar,Barra lateral del carrito de compras,module,Magento_Checko
 "Sorry, no quotes are available for this order at this time","Lo sentimos, no hay cotizaciones disponibles para este pedido en este momento",module,Magento_Checkout
 The product wasn't found. Verify the product and try again.,El producto no fue encontrado. Verifique el producto e intente nuevamente.,module,Magento_ProductAlert
 The quote item isn't found. Verify the item and try again.,No se encontró el artículo de la cotización. Verifica el artículo e inténtalo de nuevo.,module,Magento_Checkout
-The shipping address is missing. Set the address and try again.,Falta la dirección de envío. Establezca la dirección e intente nuevamente.,module,Magento_Quote
-The shipping information was unable to be saved. Verify the input data and try again.,La información de envío no se pudo guardar. Verifique los datos ingresados y vuelva a intentarlo.,module,Magento_Checkout
+The shipping address is missing. Set the address and try again.,Falta la dirección de envío. Ingresa la dirección e inténtalo de nuevo.,module,Magento_Quote
+The shipping information was unable to be saved. Verify the input data and try again.,No se pudo guardar la información de envío. Verifica los datos e inténtalo de nuevo.,module,Magento_Checkout
 The shipping method can't be set for an empty cart. Add an item to cart and try again.,El método de envío no se puede configurar para un carrito vacío. Agregue un artículo al carrito e intente nuevamente.,module,Magento_Quote
 "Unable to save address. Please, check input data.","No se puede guardar la dirección. Por favor, comprueba los datos introducidos.",module,Magento_Quote
-"Unable to save shipping information. Please, check input data.","No se puede guardar la información de envío. Por favor, comprueba los datos introducidos.",module,Magento_Checkout
+"Unable to save shipping information. Please, check input data.",No se pudo guardar la información de envío. Revisa los datos.,module,Magento_Checkout
 View Cart,Ver carrito,module,Magento_Checkout
 We can\'t find the product.,No podemos encontrar el producto.,module,Magento_ProductAlert
 We can\'t remove the item.,No podemos quitar el artículo.,module,Magento_Checkout
@@ -15947,7 +15947,7 @@ The page will be removed from the update and all scheduled changes will be lost.
 - Duplicated,- Duplicado,module,Magento_Company
 """%fieldName"" is required. Enter and try again.""%fieldName"" is required. Enter and try again.","""%fieldName"" es obligatorio. Introduzcalo y vuelva a intentarlo. ""%fieldName"" es obligatorio. Introduzcalo y vuelva a intentarlo.",module,Magento_Company
 (me),(yo),module,Magento_Company
-* Create and manage company shipping and billing addresses,* Crear y administrar la empresa de envío y facturación direcciones,module,Magento_Company
+* Create and manage company shipping and billing addresses,* Crear y administrar las direcciones de envío y facturación de la empresa,module,Magento_Company
 * Create and manage company users and teams,* Crear y gestionar equipos y usuarios de la empresa,module,Magento_Company
 * Manage user permissions for the store,* Administrar los permisos de usuario para la tienda,module,Magento_Company
 * View and edit company profile in Admin Panel,* Ver y editar el perfil de la empresa en el Panel de administración,module,Magento_Company
@@ -16424,9 +16424,9 @@ Create Account,Create Account,module,Magento_Customer
 Customer address has been updated.,La dirección del cliente ha sido actualizada.,module,Magento_Customer
 Customer Data Lifetime,Tiempo de conservación de los datos del cliente,module,Magento_Customer
 Customer not logged in,El cliente no ha iniciado sesión,module,Magento_Customer
-Default billing address has been changed.,La dirección de facturación predeterminada ha sido cambiada.,module,Magento_Customer
+Default billing address has been changed.,Se cambió la dirección de facturación predeterminada.,module,Magento_Customer
 Default Email Domain,Dominio de correo electrónico (predeterminado),module,Magento_Customer
-Default shipping address has been changed.,La dirección de envío predeterminada ha sido modificada.,module,Magento_Customer
+Default shipping address has been changed.,Se cambió la dirección de envío predeterminada.,module,Magento_Customer
 Forgot Your Password,Olvidaste tu contraseña?,module,Magento_Customer
 "If you did not request this change, please contact us.","Si usted no ha solicitado este cambio, por favor, póngase en contacto con nosotros.",module,Magento_User
 Invalid input,Entrada no válida,module,Magento_Customer
@@ -16475,8 +16475,8 @@ The password token is mismatched. Reset and try again.,El token de contraseña n
 The quote items are incorrect. Verify the quote items and try again.,Los artículos de cotización son incorrectos. Verifique los artículos de cotización e intente nuevamente.,module,Magento_Customer
 The transactional account email type is incorrect. Verify and try again.,El tipo de correo electrónico de la cuenta transaccional es incorrecto. Verifique e intente nuevamente.,module,Magento_Customer
 There are no items in customer\'s shopping cart.,No hay artículos en el carrito de la compra del cliente.,module,Magento_Customer
-There is no address id in setting default billing address.,No hay una identificación de dirección para configurar la dirección de facturación predeterminada.,module,Magento_Customer
-There is no address id in setting default shipping address.,No hay identificación de dirección en la configuración de la dirección de envío predeterminada.,module,Magento_Customer
+There is no address id in setting default billing address.,Falta el ID de la dirección al configurar la dirección de facturación predeterminada.,module,Magento_Customer
+There is no address id in setting default shipping address.,Falta el ID de la dirección al configurar la dirección de envío predeterminada.,module,Magento_Customer
 There is no customer with such id.,No hay cliente con tal identificación.,module,Magento_Customer
 There is no such address entity to delete.,No existe dicha entidad de dirección para eliminar.,module,Magento_Customer
 This account isn't confirmed. Verify and try again.,Esta cuenta no está confirmada. Verifique y vuelve a intentarlo.,module,Magento_CustomerGraphQl
@@ -16601,8 +16601,8 @@ The attribute code needs to be %1 characters or fewer. Re-enter the code and try
 The attribute no longer exists.,Este atributo ya no existe.,module,Magento_CustomerCustomAttributes
 The form type has been deleted.,Se ha eliminado el tipo de formulario.,module,Magento_CustomerCustomAttributes
 This fieldset is not empty!,Este conjunto de campos no está vacío!,module,Magento_CustomerCustomAttributes
-This is your default billing address.,Este es el valor predeterminado de dirección de facturación.,module,Magento_CustomerCustomAttributes
-This is your default shipping address.,Este es su valor predeterminado de dirección de envío.,module,Magento_CustomerCustomAttributes
+This is your default billing address.,Esta es tu dirección de facturación predeterminada.,module,Magento_CustomerCustomAttributes
+This is your default shipping address.,Esta es tu dirección de envío predeterminada.,module,Magento_CustomerCustomAttributes
 This system form type cannot be deleted.,No se puede eliminar este tipo de formulario de sistema.,module,Magento_CustomerCustomAttributes
 Type Code,Código del tipo,module,Magento_CustomerCustomAttributes
 Use in Search Option,Uso de la opción de búsqueda,module,Magento_CustomerCustomAttributes
@@ -16632,8 +16632,8 @@ Address id %1 does not exist.,El id. De dirección %1 no existe.,module,Magento_
 "Current customer does not have access to the resource ""%1""",El cliente actual no tiene acceso al recurso «%1»,module,Magento_CustomerGraphQl
 Current customer does not have permission to address id %1,El cliente actual no tiene permiso para abordar la identificación %1,module,Magento_CustomerGraphQl
 "Current customer does not have permission to address with ID ""%address_id""",El cliente actual no tiene permiso para usar la dirección con ID «%address_id»,module,Magento_CustomerGraphQl
-Customer Address %1 is set as default billing address and can not be deleted,La dirección del cliente %1 se establece como dirección de facturación predeterminada y no se puede eliminar,module,Magento_CustomerGraphQl
-Customer Address %1 is set as default shipping address and can not be deleted,La dirección del cliente %1 se establece como dirección de envío predeterminada y no se puede eliminar,module,Magento_CustomerGraphQl
+Customer Address %1 is set as default billing address and can not be deleted,La dirección del cliente %1 está configurada como dirección de facturación predeterminada y no se puede eliminar,module,Magento_CustomerGraphQl
+Customer Address %1 is set as default shipping address and can not be deleted,La dirección del cliente %1 está configurada como dirección de envío predeterminada y no se puede eliminar,module,Magento_CustomerGraphQl
 "Customer id ""%customer_id"" does not exist.","El id de cliente ""%customer_id"" no existe.",module,Magento_CustomerGraphQl
 Customer id %1 does not exist.,No existe el cliente con ID %1.,module,Magento_CustomerGraphQl
 "Customer with id ""%customer_id"" does not exist.","El cliente con id ""%customer_id"" no existe.",module,Magento_CustomerGraphQl
@@ -17285,8 +17285,8 @@ Type:,Tipo:,module,Magento_GiftRegistry
 Unknown gift registry identifier,Identificador de registro de regalo desconocido,module,Magento_GiftRegistry
 Update Gift Registry,Actualizar el registro de regalo,module,Magento_GiftRegistry
 Update Quantity,Actualizar cantidad,module,Magento_GiftRegistry
-Use gift registry shipping address,Utilizar la dirección de envío de registro de regalo,module,Magento_GiftRegistry
-Use the gift registry shipping address,"Utilizar el registro de regalo, dirección de envío",module,Magento_GiftRegistry
+Use gift registry shipping address,Usar la dirección de envío de la lista de regalos,module,Magento_GiftRegistry
+Use the gift registry shipping address,Usar la dirección de envío de la lista de regalos,module,Magento_GiftRegistry
 View Gift Registry %1,Ver registro de regalo %1,module,Magento_GiftRegistry
 "Virtual, Downloadable, and virtual Gift Card products cannot be added to gift registries.","Productos de tarjetas de regalo virtuales, descargables y virtuales no se pueden agregar a los registros de regalos.",module,Magento_GiftRegistry
 We can't add shopping cart items to the gift registry right now.,No podemos agregar artículos de carro comercial en el registro de regalo en este momento.,module,Magento_GiftRegistry
@@ -17421,15 +17421,15 @@ Your export file is ready,El archivo de exportación está listo,module,Magento_
 A payment method isn't defined for instance purchase. Verify and try again.,Un método de pago no está definido para este caso de compra. Compruébelo y vuelva a intentarlo.,module,Magento_InstantPurchase
 Appropriate shipping method is not available.,El método de envío apropiado no está disponible.,module,Magento_InstantPurchase
 Are you sure you want to place order and pay?,¿Estás seguro de que quieres hacer un pedido y pagar?,module,Magento_InstantPurchase
-Billing address is not defined for instance purchase.,La dirección de facturación no está definida para compra de instancia.,module,Magento_InstantPurchase
+Billing address is not defined for instance purchase.,No hay una dirección de facturación definida para la compra instantánea.,module,Magento_InstantPurchase
 Cheapest price,Precio más barato,module,Magento_InstantPurchase
 Instant Purchase,Compra inmediata,module,Magento_ReleaseNotification
 Instant Purchase Confirmation,Confirmación de compra instantánea,module,Magento_InstantPurchase
 Instant purchase integration not available for token.,Integración de compra instantánea no disponible para token.,module,Magento_InstantPurchase
-Payment method is not defined for instance purchase.,El método de pago no está definido para compra de instancia.,module,Magento_InstantPurchase
-Payment method with vault and instant purchase support should be enabled.,El soporte para el método de pago con caja fuerte y compra instantánea debe estar habilitado.,module,Magento_InstantPurchase
-Shipping address is not defined for instance purchase.,La dirección de envío no está definida para compra de instancia.,module,Magento_InstantPurchase
-Shipping method is not defined for instance purchase.,El método de envío no está definido para compra de instancia.,module,Magento_InstantPurchase
+Payment method is not defined for instance purchase.,No hay un método de pago definido para la compra instantánea.,module,Magento_InstantPurchase
+Payment method with vault and instant purchase support should be enabled.,Habilita un método de pago que permita guardar los datos de pago y sea compatible con la compra instantánea.,module,Magento_InstantPurchase
+Shipping address is not defined for instance purchase.,No hay una dirección de envío definida para la compra instantánea.,module,Magento_InstantPurchase
+Shipping method is not defined for instance purchase.,No hay un método de envío definido para la compra instantánea.,module,Magento_InstantPurchase
 Specified payment method is not available now.,El método de pago especificado no está disponible ahora.,module,Magento_InstantPurchase
 Specified shipping method is not available.,El método de envío especificado no está disponible.,module,Magento_InstantPurchase
 "A consumer with ""%1"" ID doesn't exist. Verify the ID and try again.","No existe un consumidor con ID ""%1"". Verifique la identificación e intente nuevamente.",module,Magento_Integration
@@ -17815,8 +17815,8 @@ Are you sure you want to delete this quote?,¿Seguro que deseas eliminar este pe
 Attach file,Adjuntar archivo,module,Magento_NegotiableQuote
 Attached files,Archivos adjuntos,module,Magento_NegotiableQuote
 Attachment not found.,No se ha encontrado adjunto,module,Magento_NegotiableQuote
-Buyer added or changed the shipping address. You may want to offer the shipping price or / and review the offer amount.,El comprado ha cambiado o añadido la dirección de envío. Puede que desee ofertar el precio del envío o / revisar el precio.,module,Magento_NegotiableQuote
-Cannot add the shipping method. You must add a shipping address into the quote first.,No se puede añadir el método de envío. Debes añadir una dirección de envío primero.,module,Magento_NegotiableQuote
+Buyer added or changed the shipping address. You may want to offer the shipping price or / and review the offer amount.,El comprador agregó o cambió la dirección de envío. Puedes cotizar el costo del envío o revisar el importe de la oferta.,module,Magento_NegotiableQuote
+Cannot add the shipping method. You must add a shipping address into the quote first.,No se pudo agregar el método de envío. Primero agrega una dirección de envío a la cotización.,module,Magento_NegotiableQuote
 Cannot attach the file %filename. The maximum allowed file size is %size Mb.,No se puede adjuntar el archivo %filename. El tamaño máximo permitido es %size Mb.,module,Magento_NegotiableQuote
 Cannot create a B2B quote.,No se puede crear el pedido B2B.,module,Magento_NegotiableQuote
 Cannot create a B2B quote. You must provide one or more quote items.,No se puede crear un pedido B2B. Deber proveer uno o más productos del pedido.,module,Magento_NegotiableQuote
@@ -17957,7 +17957,7 @@ Quote request rules,Solicitar reglas del pedido,module,Magento_NegotiableQuote
 Quote Subtotal,Subtotal del Presupuesto,module,Magento_NegotiableQuote
 Quote Subtotal (Excl. Tax),Subtotal (IVA no incluido),module,Magento_NegotiableQuote
 Quote Subtotal (Incl. Tax),Subtotal del Presupuesto (Iva incluido),module,Magento_NegotiableQuote
-Quote taxes have been recalculated because the buyer added or changed the shipping address. You may want to review the offer amount.,Los impuestos del pedido han sido recalculados porque el comprador ha cambiado o añadido la dirección del envío. Puede que desee revisar el importe.,module,Magento_NegotiableQuote
+Quote taxes have been recalculated because the buyer added or changed the shipping address. You may want to review the offer amount.,Se recalcularon los impuestos de la cotización porque el comprador agregó o cambió la dirección de envío. Revisa el importe de la oferta.,module,Magento_NegotiableQuote
 Quote taxes have been recalculated because you have added or changed the shipping address. The negotiated price is no longer valid. Please re-submit the quote to Seller.,"Los impuestos del presupuesto se han recalculado porque ha agregado o cambiado la dirección de envío. El precio negociado ya no es válido. Por favor, reenvíe el presupuesto al vendedor.",module,Magento_NegotiableQuote
 Quote Total,Total presupuesto,module,Magento_NegotiableQuote
 Quote Total (Base),Total presupuesto (Base),module,Magento_NegotiableQuote
@@ -17981,7 +17981,7 @@ Requested shipping method is not found. Row ID: ShippingMethodID = %ShippingMeth
 Sales Rep,Representante de ventas,module,Magento_NegotiableQuote
 Sales Rep.:,Rep. de ventas:,module,Magento_NegotiableQuote
 Save as Draft,Guardar como borrador,module,Mageplaza_Blog 
-Select a shipping address from your address book.,Seleccionar dirección de envío de la agenda.,module,Magento_NegotiableQuote
+Select a shipping address from your address book.,Selecciona una dirección de envío de tu libreta de direcciones.,module,Magento_NegotiableQuote
 Select Cancel to stay on the current page.,Seleccione Cancelar para permanecer en la página actual.,module,Magento_RequisitionList
 Select Existing Address,Seleccionar una Dirección existente,module,Magento_NegotiableQuote
 Seller,Vendedor,module,Magento_NegotiableQuote
@@ -18037,7 +18037,7 @@ This quote is currently locked for editing. It will become available once releas
 This quote is currently locked for editing. It will become available once released by the Merchant.,Este presupuesto está actualmente bloqueado para su edición. Estará disponible una vez que sea liberado por el Comerciante.,module,Magento_NegotiableQuote
 This quote will be charged in %1. The prices are given in %2 as reference only.,Este pedido se cobrará en %1. Los precios se dan en %2 solo como referencia.,module,Magento_NegotiableQuote
 Total Cost,Costo total,module,Magento_NegotiableQuote
-Unable to update shipping address,No se ha podido actualizar la dirección de envío,module,Magento_NegotiableQuote
+Unable to update shipping address,No se pudo actualizar la dirección de envío,module,Magento_NegotiableQuote
 Update Catalog Prices,Actualizar precios del catálogo,module,Magento_NegotiableQuote
 Update Prices,Actualizar Precios,module,Magento_NegotiableQuote
 updated quote,presupuesto actualizado,module,Magento_NegotiableQuote
@@ -18058,10 +18058,10 @@ You are not an owner of this quote. You cannot edit it or take any actions on it
 You cannot attach more than ten files per comment.,No puede adjuntos más de diez archivos por comentario.,module,Magento_NegotiableQuote
 You cannot update the quote status.,No puede actualizar el estado del pedido.,module,Magento_NegotiableQuote
 You closed the quote.,Has cerrado el pedido.,module,Magento_NegotiableQuote
-You have added or changed the shipping address on this quote. Please re-submit the quote to Seller.,"Usted ha agregado o cambiado la dirección de envío en este presupuesto. Por favor, reenvíe el presupuesto al vendedor.",module,Magento_NegotiableQuote
+You have added or changed the shipping address on this quote. Please re-submit the quote to Seller.,Agregaste o cambiaste la dirección de envío de esta cotización. Envíala de nuevo al vendedor.,module,Magento_NegotiableQuote
 You have deleted the quote.,Ha eliminado el pedido.,module,Magento_NegotiableQuote
 You have items in your shopping cart. Would you like to merge items in this order with items of this shopping cart or replace them?,Tienes artículos en tu carrito de compras. ¿Le gustaría combinar artículos en este pedido con artículos de este carrito de compras o reemplazarlos?,module,Magento_RequisitionList
-You have no shipping address for this quote.,No tiene una dirección de envío para este presupuesto.,module,Magento_NegotiableQuote
+You have no shipping address for this quote.,Esta cotización no tiene una dirección de envío.,module,Magento_NegotiableQuote
 You have updated the items in the quote.,Has actualizado los productos de este pedido.,module,Magento_NegotiableQuote
 You've removed the item from quote.,Has eliminado el producto del pedido.,module,Magento_NegotiableQuote
 Your file could not be uploaded. Please try again.,El archivo no pudo subirse. Inténtelo nuevamente.,module,Magento_NegotiableQuote
@@ -18230,12 +18230,12 @@ Cart %1 doesn\'t contain products,El carrito%1 no contiene productos,module,Mage
 Cart isn't assigned to correct store,El carrito no está asignado a la tienda correcta.,module,Magento_Quote
 Current customer does not have an active cart.,El cliente actual no tiene un carrito activo.,module,Magento_Quote
 Enter a valid payment method and try again.,Ingrese un método de pago válido e intente nuevamente.,module,Magento_Quote
-Please check the billing address information.,"Por favor, compruebe la información de la dirección de facturación.",module,Magento_Quote
-Please check the shipping address information.,"Por favor, compruebe la información de la dirección de envío.",module,Magento_Quote
+Please check the billing address information.,Revisa la dirección de facturación.,module,Magento_Quote
+Please check the shipping address information.,Revisa la dirección de envío.,module,Magento_Quote
 Something went wrong. Please try to place the order again.,"Algo salió mal. Por favor, intente hacer el pedido de nuevo.",module,Magento_Quote
 The %1 Cart doesn't contain the %2 item.,El carrito %1 no contiene el artículo %2.,module,Magento_Quote
 The address failed to save. Verify the address and try again.,La dirección no se pudo guardar. Verifique la dirección y vuelva a intentarlo.,module,Magento_Quote
-"The Cart includes virtual product(s) only, so a shipping address is not used.","El carrito incluye productos virtuales solamente, por lo que no se utiliza una dirección de envío.",module,Magento_Quote
+"The Cart includes virtual product(s) only, so a shipping address is not used.","El carrito sólo contiene productos virtuales, por lo que no se usa una dirección de envío.",module,Magento_Quote
 The coupon code couldn't be applied. Verify the coupon code and try again.,El código de cupón no se pudo aplicar. Verifique el código de cupón y vuelva a intentarlo.,module,Magento_Quote
 The coupon code couldn't be deleted. Verify the coupon code and try again.,El código de cupón no se pudo eliminar. Verifique el código de cupón y vuelva a intentarlo.,module,Magento_Quote
 The coupon code isn't valid. Verify the code and try again.,El código de cupón no es válido. Verifique el código y vuelva a intentarlo.,module,Magento_Quote
@@ -18822,7 +18822,7 @@ Your reward point was successfully applied,Su punto de recompensa fue aplicado c
 %store_name: Return #%increment_id update,%store_name: retorno #%increment_id actualización,module,Magento_Rma
 A quantity of %1 is greater than you can return.,Cantidad de %1 es mayor que puede volver.,module,Magento_Rma
 A quantity you're trying to add exceeds the number of products we shipped.,Una cantidad que está tratando de agregar excede el número de productos que enviamos.,module,Magento_Rma
-Account &amp; Shipping Information,Información de Cuenta y Envío,module,Magento_Rma
+Account &amp; Shipping Information,Información de la cuenta y del envío,module,Magento_Rma
 Add Details,Agregar detalles,module,Magento_Rma
 Add Item To Return,Agregar producto a devolución,module,Magento_Rma
 Add Selected Product(s) to returns,Agregar productos seleccionados a los rendimientos,module,Magento_Rma
@@ -18878,7 +18878,7 @@ No items for bundle product,No hay artículos para paquete de producto,module,Ma
 "No such entity with %1 = %2, %3 = %4","No existe tal entidad con %1 = %2, %3 = %4",module,Magento_Rma
 Only one RMA is available for printing,Solo RMA está disponible para la impresión,module,Magento_Rma
 Order &amp; Account Information,Información de pedido y de cuenta,module,Magento_Rma
-Order Shipping Address,Dirección de envío,module,Magento_Rma
+Order Shipping Address,Dirección de envío del pedido,module,Magento_Rma
 Partially Approved,Parcialmente aprobado,module,Magento_Rma
 Partially Authorized,Parcialmente aprobado,module,Magento_Rma
 Partially Rejected,Rechazado parcialmente,module,Magento_Rma
@@ -21145,7 +21145,7 @@ Delivery To,Envíar a,module,Magestore_PurchaseOrderSuccess
 Discount (%),Descuento (%),module,Magestore_PurchaseOrderSuccess
 Discount(%),Descuento(%),module,Magestore_PurchaseOrderSuccess
 Grand Total (excl. Tax),Total general (sin impuestos),module,Magestore_PurchaseOrderSuccess
-Grand Total (incl. Tax),Total general (IVA incluido),module,Magestore_PurchaseOrderSuccess
+Grand Total (incl. Tax),Total general (con impuestos),module,Magestore_PurchaseOrderSuccess
 Import Product,Importar producto,module,Magestore_SupplierSuccess
 List Purchase Order,Lista de pedido,module,Magestore_PurchaseOrderSuccess
 List Quotations,Lista de cotizacioness,module,Magestore_PurchaseOrderSuccess
@@ -21768,8 +21768,8 @@ Payment Detail: cc_rejected_other_reason,Detalle del Pago: Rechazo general,modul
 Payment Detail: pending_contingency,Detalle del Pago: pendiente,module,MercadoPago_Core
 Payment Id (Mercado Pago): %1,Número de Pago (Mercado Pago): %1,module,MercadoPago_Core
 Payment information,Datos de pago,module,MercadoPago_Core 
-Payment method does not process installments.,Este método no acepta meses.,module,MercadoPago_Core 
-Payment method or credit card invalid. Please check the form data and retry.,"""El método de pago o tarjeta de crédito son inválidos. Por favor verifique los datos ingresados y vuelva a intentarlo.""",module,MercadoPago_Core 
+Payment method does not process installments.,Este método de pago no permite pagos a plazos.,module,MercadoPago_Core 
+Payment method or credit card invalid. Please check the form data and retry.,El método de pago o la tarjeta de crédito no son válidos. Revisa los datos e inténtalo de nuevo.,module,MercadoPago_Core 
 Payment Method selected does not process payments for the selected amount. Choose another card or another payment method.,El medio de pago seleccionado no procesa pagos del monto seleccionado. Elige otro medio de pago.,module,MercadoPago_Core 
 Payment Method selected does not process payments in installments selected. Choose another card or another payment method.,El medio de pago seleccionado no procesa pagos en la cuota seleccionada. Elige otra tarjeta u otro medio de pago.,module,MercadoPago_Core 
 Payment Method selected is not available at this time. Choose another card or another payment method.,El medio de pago seleccionado no está disponible en este momento. Elige otra tarjeta u otro medio de pago.,module,MercadoPago_Core 
